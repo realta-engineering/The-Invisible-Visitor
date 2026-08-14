@@ -1,0 +1,17 @@
+{
+  "name": "The Invisible Visitor",
+  "short_name": "Invisible Visitor",
+  "description": "A multigenerational interactive story about the black hole humanity almost missed.",
+  "start_url": "/The-Invisible-Visitor/",
+  "display": "standalone",
+  "background_color": "#10110f",
+  "theme_color": "#10110f",
+  "icons": [
+    {
+      "src": "/The-Invisible-Visitor/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

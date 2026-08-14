@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{i as t}from"./framework-CXnKph_e.js";var n=e(t(),1);function r(){return(0,n.useEffect)(()=>{`serviceWorker`in navigator&&navigator.serviceWorker.register(`/The-Invisible-Visitor/sw.js`)},[]),null}export{r as ServiceWorkerRegistration};
