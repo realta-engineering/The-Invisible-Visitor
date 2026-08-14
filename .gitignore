@@ -1,0 +1,15 @@
+# macOS metadata
+.DS_Store
+
+# Local build metadata
+.vite/
+.assetsignore
+
+# Hosting configuration not used by GitHub Pages
+_headers
+
+# Assets not used by the two-chapter public edition
+data/
+file.svg
+globe.svg
+window.svg
