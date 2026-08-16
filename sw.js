@@ -1,6 +1,6 @@
-const CACHE = "invisible-visitor-preview-v1";
-const ROOT = "/The-Invisible-Visitor/";
-const CORE = [ROOT, `${ROOT}manifest.webmanifest`, `${ROOT}favicon.svg`];
+const CACHE = "invisible-visitor-v2";
+const BASE = "/The-Invisible-Visitor";
+const CORE = [`${BASE}/`, `${BASE}/manifest.webmanifest`, `${BASE}/favicon.svg`];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(CORE)));
@@ -18,5 +18,5 @@ self.addEventListener("fetch", (event) => {
     const copy = response.clone();
     caches.open(CACHE).then((cache) => cache.put(event.request, copy));
     return response;
-  }).catch(() => caches.match(event.request).then((cached) => cached || caches.match(ROOT))));
+  }).catch(() => caches.match(event.request).then((cached) => cached || caches.match(`${BASE}/`))));
 });
