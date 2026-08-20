@@ -1,4 +1,4 @@
-const CACHE = "invisible-visitor-v2";
+const CACHE = "invisible-visitor-v3";
 const BASE = "/The-Invisible-Visitor";
 const CORE = [`${BASE}/`, `${BASE}/manifest.webmanifest`, `${BASE}/favicon.svg`];
 
