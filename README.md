@@ -1,6 +1,6 @@
 # The Invisible Visitor
 
-This public preview contains Chapters 1–3 of *The Invisible Visitor*, an interactive science-fiction story for young readers.
+This public preview contains Chapters 1–4 of *The Invisible Visitor*, an interactive science-fiction story for young readers.
 
 Read it at: https://realta-engineering.github.io/The-Invisible-Visitor/
 
